@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:39",
+  "updated_at": "2026-12-24 04:45",
   "items": [
     {
       "carrier": "ahamo",
@@ -57,12 +57,12 @@
       "carrier": "ahamo",
       "model": "iPhone 17 Pro",
       "storage": "128GB",
-      "price_gross": 230340,
+      "price_gross": 282260,
       "discount_official": 0,
-      "program_exemption": 88880,
+      "program_exemption": 112640,
       "points_awarded": 0,
-      "price_effective_rent": 141460,
-      "price_effective_buyout": 230340,
+      "price_effective_rent": 169620,
+      "price_effective_buyout": 282260,
       "variants": [],
       "url": "https://ahamo.com/products/iphone/"
     },
